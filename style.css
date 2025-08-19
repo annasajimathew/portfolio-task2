@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#container{
+    background-color: rgba(199, 195, 195, 0.861);
+    width: 100%;
+}
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background-color: rgb(136, 186, 169);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding : 0% 5%;
+    z-index: 1000;
+    
+    
+}
+#logo{
+    background-color: rgb(81, 56, 23);;
+    border: solid rgb(245, 229, 206) ;
+    padding: 7px;
+    color:rgb(245, 229, 206);
+   
+}
+.list-items{
+    list-style: none;
+    display: inline;
+    margin: 10px;
+}
+.links{
+    text-decoration: none;
+    color: rgb(69, 47, 19);
+    font-weight: 600;
+}
+.links:hover{
+    color: white;
+    border: solid white;
+    padding: 3px;
+    
+}
+h1{
+    background-image: url('./images/bg1.jpg');
+    width: 100%;
+    background-size: cover ;
+    height: 400px;
+    
+}
+#bg{
+    color: rgb(245, 229, 206);
+    font-size: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-style: oblique;
+    margin: 0 0 20px 0;
+
+}  
+#sc{
+    margin-top: 220px;
+    margin-right: 100px;
+}
+#home{
+    margin: 20% 0 5% 0%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+h4{
+    color:rgb(16, 139, 98) ;
+}
+#img1{
+    width: 40%;
+    margin-top: 50px;
+    
+}
+.button{
+    text-decoration: none;
+    background-color: rgb(239, 236, 232);
+    color: rgb(10, 174, 119);
+    padding: 5px;
+    display: inline-block;  /* to avoid overlapping */
+    margin-top: 10px;
+    font-size: 10px;
+    border: solid rgb(10, 174, 119);;
+}
+.button:hover{
+    color: rgb(74, 54, 29);
+}
+
+ #brew{
+    margin: 0 0 5% 5%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+ }
+ .brew-img{
+    width: 110%;
+ }
+ #shop{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+ }
+ .shop-img{
+    width: 40%;
+    
+ }
+ .home-contents, .brew-contents ,.shop-contents {
+    max-width: 700px;
+}
+footer{
+    background-color:  rgb(136, 186, 169);
+    color: black;
+    text-align: center;
+    padding: 10px 10px;
+    font-size: 14px;
+  }
+  
+  footer a {
+    color:rgb(235, 231, 220);
+    text-decoration: none;
+  }
+  footer a:hover{
+    color: rgb(230, 47, 65);
+  }
+  .p1{
+    color: rgb(98, 68, 28);
+    font-family: "Merriweather", serif;
+    font-size: 13px;
+    line-height: 1.3rem;
+  }
+  html{
+    scroll-behavior:smooth;
+}
+::-webkit-scrollbar{
+    width: 10px;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb{
+    background-color:  rgb(98, 68, 28);
+    border-radius: 10px;
+}
+.up-arrow{
+    float: right;
+    margin: -40px 30px 30px 0px;
+}
